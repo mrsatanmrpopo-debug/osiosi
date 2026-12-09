@@ -1,33 +1,38 @@
+
 <!DOCTYPE html>
 <html lang="es">
-        <head> 
-        <style>
-                .contenedor { 
-                        display: flex;
-                        height:400px;
-                }
-                .izquierda { 
-                        background-color: lightblue;
-                        width:30%;
-                        padding:15px;
-                }
-                .derecha { 
-                        background-color: black;
-                        width:70%;
-                        padding:15px;
-                }
-                </style> 
+<head>
     <meta charset="UTF-8">
-    <title>puchaina papoi madre</title>
+    <title>Mi primera página</title>
 
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .contenedor {
+            display: flex;
+            height: 400px;
+        }
+
+        .izquierda {
+            background-color: lightblue;
+            width: 30%;
+            padding: 15px;
+        }
+
+        .derecha {
+            background-color: black;
+            color: white;
+            width: 70%;
+            padding: 15px;
+        }
+
         body {
-        
             background: #151525;
             color: orange;
             font-family: Arial;
             text-align: center;
-            padding: 100px 20px;
         }
 
         h1 {
@@ -43,30 +48,32 @@
             cursor: pointer;
         }
     </style>
-</head> 
+</head>
 
 <body>
-       <div class="contenedor">
-               <div class="izquierda">
-                <h2>mi menu</h2>
-                <p>inicio</p>
-                <p>papoi</p>
-                <p>onichan</p>
-                </div>
-                <div class=" <h1>¡Hola, mundo!</h1>
 
-    <p>ola puchainos ijos de su mami.</p>
+    <div class="contenedor">
 
-    <button onclick="alert('¡aaaaahhhh me encanto mi amor¡')">
-        tocame mi puchaina
-    </button>
-    <button onclick="location.href='https://es.pornhub.com/'"> 
-            suprise
-    </button>      derecha">
-                <h1>oliwis</h1>
-                <p>como estas mi vida</p>
-                </div>
-       </div> 
-     
+        <div class="izquierda">
+            <h2>Mi menú</h2>
+            <p>Inicio</p>
+            <p>Papoi</p>
+            <p>Onichan</p>
+        </div>
+
+        <div class="derecha">
+            <h1>Oliwis</h1>
+            <p>¿Cómo estás?</p>
+
+            <h1>¡Hola, mundo!</h1>
+            <p>Esta es mi primera página.</p>
+
+            <button onclick="alert('¡Hola!')">
+                Presióname
+            </button>
+        </div>
+
+    </div>
+
 </body>
 </html>
