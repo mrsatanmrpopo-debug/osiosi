@@ -16,12 +16,38 @@
         }
 
         .izquierda {
+            .izquierda button {
+                diplay: block;
+                width: 100%;
+                margin:10px 0;
+            }
+            <div class="izquierda">
+            <h2>menu</div>
+           <button onclick="mostrar('inicio') iniciando </button>
+            <button onclick="mostrar('papoi') olaaaaaa </button>
+            <button onclick="mostrar('onichan') jiji </button>
+            </div>
             background-color: lightblue;
             width: 30%;
             padding: 15px;
         }
 
         .derecha {
+            <div class="derecha">
+            <div id="inicio"class="contenido">
+            <h1>heloooooou</h1>
+            <p>este soy yo antes de que todo se fuera al carajo</p>
+            </div>
+            <div id="papoi" class="contenido" hidden>
+            <h1>tu le pera con la papaya</h1>
+            <p>lolipop lolipop loli loli loli pop</p>
+            </div>
+            <div id="onichan" class="contenido" hidden>
+            <h1>dame un grrrrr</h1>
+            <p>i loveeee youuu¡¡¡, the moon?</p>
+            </div
+            </div>
+            
             background-color: black;
             color: white;
             width: 70%;
@@ -51,7 +77,19 @@
 </head>
 
 <body>
+   <script>
+function mostrar(nombre) {
 
+    let contenidos = document.querySelectorAll(".contenido");
+
+    contenidos.forEach(function(elemento) {
+        elemento.hidden = true;
+    });
+
+    document.getElementById(nombre).hidden = false;
+
+}
+</script>
     <div class="contenedor">
 
         <div class="izquierda">
