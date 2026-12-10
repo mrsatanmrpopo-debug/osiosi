@@ -1,70 +1,63 @@
 
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Mi primera página</title>
 
+    <!-- CSS: DISEÑO DE LA PÁGINA -->
     <style>
+
         * {
             box-sizing: border-box;
         }
 
+        /* CONTENEDOR PRINCIPAL */
         .contenedor {
             display: flex;
-            height: 98vh;
+            min-height: 98vh;
         }
 
+        /* PANEL IZQUIERDO */
         .izquierda {
-            .izquierda button {
-                diplay: block;
-                width: 100%;
-                margin:10px 0;
-            }
-            <div class="izquierda">
-            <h2>menu</div>
-           <button onclick="mostrar('inicio') iniciando </button>
-            <button onclick="mostrar('papoi') olaaaaaa </button>
-            <button onclick="mostrar('onichan') jiji </button>
-            </div>
             background-color: lightblue;
             width: 30%;
             padding: 15px;
         }
 
+        /* BOTONES DEL MENÚ */
+        .izquierda button {
+            display: block;
+            width: 100%;
+            margin: 10px 0;
+        }
+
+        /* PANEL DERECHO */
         .derecha {
-            <div class="derecha">
-            <div id="inicio"class="contenido">
-            <h1>heloooooou</h1>
-            <p>este soy yo antes de que todo se fuera al carajo</p>
-            </div>
-            <div id="papoi" class="contenido" hidden>
-            <h1>tu le pera con la papaya</h1>
-            <p>lolipop lolipop loli loli loli pop</p>
-            </div>
-            <div id="onichan" class="contenido" hidden>
-            <h1>dame un grrrrr</h1>
-            <p>i loveeee youuu¡¡¡, the moon?</p>
-            </div
-            </div>
-            
             background-color: black;
             color: white;
             width: 70%;
             padding: 15px;
         }
 
+        /* DISEÑO GENERAL */
         body {
             background: #151525;
             color: orange;
             font-family: Arial;
             text-align: center;
+            margin: 0;
         }
 
         h1 {
             color: #a78bfa;
         }
 
+        /* TODOS LOS BOTONES */
         button {
             background: #805ad5;
             color: white;
@@ -73,45 +66,96 @@
             border-radius: 10px;
             cursor: pointer;
         }
+
     </style>
 </head>
 
 <body>
-   <script>
-function mostrar(nombre) {
 
-    let contenidos = document.querySelectorAll(".contenido");
-
-    contenidos.forEach(function(elemento) {
-        elemento.hidden = true;
-    });
-
-    document.getElementById(nombre).hidden = false;
-
-}
-</script>
+    <!-- ESTRUCTURA PRINCIPAL -->
     <div class="contenedor">
 
+        <!-- PANEL IZQUIERDO: MENÚ -->
         <div class="izquierda">
-            <h2>Mi menú</h2>
-            <p>Inicio</p>
-            <p>Papoi</p>
-            <p>Onichan</p>
+
+            <h2>Menu</h2>
+
+            <button onclick="mostrar('inicio')">
+                Iniciando
+            </button>
+
+            <button onclick="mostrar('papoi')">
+                Olaaaaaa
+            </button>
+
+            <button onclick="mostrar('onichan')">
+                Jiji
+            </button>
+
         </div>
 
+
+        <!-- PANEL DERECHO: CONTENIDO -->
         <div class="derecha">
-            <h1>Oliwis</h1>
-            <p>¿Cómo estás?</p>
 
-            <h1>¡Hola, mundo!</h1>
-            <p>Esta es mi primera página.</p>
+            <!-- PESTAÑA INICIO -->
+            <div id="inicio" class="contenido">
 
-            <button onclick="alert('¡Hola!')">
-                Presióname
-            </button>
+                <h1>Helooooooou</h1>
+
+                <p>
+                    Este soy yo antes de que todo se fuera al carajo.
+                </p>
+
+            </div>
+
+
+            <!-- PESTAÑA PAPOI -->
+            <div id="papoi" class="contenido" hidden>
+
+                <h1>Tu le pera con la papaya</h1>
+
+                <p>
+                    Lolipop lolipop loli loli loli pop
+                </p>
+
+            </div>
+
+
+            <!-- PESTAÑA ONICHAN -->
+            <div id="onichan" class="contenido" hidden>
+
+                <h1>Dame un grrrrr</h1>
+
+                <p>
+                    I loveeee youuu, the moon?
+                </p>
+
+            </div>
+
         </div>
 
     </div>
+
+
+    <!-- JAVASCRIPT: FUNCIONAMIENTO DE LAS PESTAÑAS -->
+    <script>
+
+        function mostrar(nombre) {
+
+            let contenidos = document.querySelectorAll(".contenido");
+
+            contenidos.forEach(function(elemento) {
+
+                elemento.hidden = true;
+
+            });
+
+            document.getElementById(nombre).hidden = false;
+
+        }
+
+    </script>
 
 </body>
 </html>
